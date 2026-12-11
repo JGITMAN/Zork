@@ -83,6 +83,10 @@ Each game has two illustrated maps drawn in the style of an old parchment chart.
 - **Explorer's Map:** the lands and passages, with treasures, secret routes and puzzle solutions left out.
 - **Full Map:** everything, including what each blocked passage needs. It has spoilers.
 
+These maps were not included with the original games. Adventurers were meant to draw their own maps as they explored, and working out the geography was part of the puzzle. The maps here are for reference only: use them once you've completed the game, or if you're absolutely stuck.
+
+**The Full Maps contain spoilers.**
+
 ![A section of the Zork I Full Map](screenshots/map-detail.jpg)
 
 The reference cards are one printable page each. They list Zork's own commands, this edition's keys and settings, a few plain-English examples, and spoiler-free tips for that game.

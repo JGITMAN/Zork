@@ -97,6 +97,10 @@ Choose Map from the menu (F3, then 2) or type MAP to open the map. It is built f
 
 Press Esc or click OK to close the map.
 
+### The printed maps
+
+This edition comes with two printed maps of *Zork III*: the **Explorer's Map** (`zork-iii-explorers-map.pdf`), which leaves out secrets and puzzle solutions, and the **Full Map** (`zork-iii-full-map.pdf`), which shows every room and passage. These maps were not included with the original game. Adventurers were meant to draw their own map as they played. Use them for reference only: once you've completed the game, or if you're absolutely stuck. **The Full Map contains spoilers.**
+
 ### Getting hints
 
 Hints are off when you first start, so nothing is given away unless you want it. To use them, turn **Hints** on in Settings (F2, then 5).

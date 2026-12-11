@@ -10,7 +10,7 @@
 
 **Before You Begin**
 
-- [Playing the Caldwell Z-Machine for Browsers Edition](#playing-the-caldwell-z-machine-for-browsers-edition) — The screen · Function keys · Saving · The map · Hints
+- [Playing the Caldwell Z-Machine for Browsers Edition](#playing-the-caldwell-z-machine-for-browsers-edition) — The screen · Function keys · Saving · The map · The printed maps · Hints
 
 **Section I: About Zork I**
 
@@ -132,6 +132,10 @@ Choose Map from the menu (F3, then 2) or type MAP to open the map. It is built f
 - The map is saved with your game and stays in step with UNDO, SAVE and RESTORE.
 
 Press Esc or click OK to close the map.
+
+### The printed maps
+
+This edition comes with two printed maps of *Zork I*: the **Explorer's Map** (`zork-i-explorers-map.pdf`), which leaves out secrets and puzzle solutions, and the **Full Map** (`zork-i-full-map.pdf`), which shows every room and passage. These maps were not included with the original game. Adventurers were meant to draw their own map as they played. Use them for reference only: once you've completed the game, or if you're absolutely stuck. **The Full Map contains spoilers.**
 
 ### Getting hints
 
