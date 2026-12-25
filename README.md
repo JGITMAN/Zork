@@ -71,7 +71,7 @@ Everything is optional. With the extras switched off, each game plays exactly as
 | | |
 |---|---|
 | ![Blue screen with the animated border](screenshots/zork1-playing.png)<br>Blue screen, animated border | ![Blue screen without the border](screenshots/no-border.png)<br>Blue screen, no border |
-| ![Black screen with the animated border](screenshots/dark.png)<br>Black screen, animated border | ![Black screen without the border](screenshots/dark-no-border.png)<br>Black screen, no border |
+| ![Black screen with the animated border](screenshots/dark.png)<br>Black screen, animated border | ![Black screen without the border](screenshots/black-screen-plain.png)<br>Black screen, no border |
 | ![Asking in plain English](screenshots/plain-english.png)<br>Asking in plain English | ![The in-game map](screenshots/in-game-map.png)<br>The in-game map |
 | ![Command buttons](screenshots/command-buttons.png)<br>Command buttons | ![Settings](screenshots/settings.png)<br>Settings (F2) |
 | ![Zork II](screenshots/zork2-start.png)<br>Zork II: The Wizard of Frobozz | ![Zork III](screenshots/zork3-start.png)<br>Zork III: The Dungeon Master |
